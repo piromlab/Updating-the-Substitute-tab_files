@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://28t9xwwplppgpkx4tl6yn7jleflpte3t4owycnnj8cod5qh3dg-h842232647.scf.usercontent.goog/a2527f42-2015-4019-825f-19227575e5cf -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiIyZTMwMWM0NjZiODAtaW50ZXJhY3RpdmVfc3Vic3RpdHV0ZV9tYW51YWwuaHRtbC04NjgifSwiZXhwIjoxNzY1ODY4Njc0LCJpYXQiOjE3NjU4NjUwNzQsImFsZyI6IlJTMjU2In0.fIRqtI9BubAjG3R1eeycJ3THxoQuyBLwcap2ZsOxtRfctfjURYGGJjMKQsWyEGdeME3YUygPZT4RCF5DMJL9Q7cJV8wPR-ZiNfPe1TuWJzDvBSXKQ3Hme4gLJcSjvTZohkNz5A1NFbsHsdvn5kFzsbiYQVP42vyfUiZauUDmh3FupmHTsPW-0bd_Z5XMejj-Q17gCVeAJOcydADg8_yMCYP_x-_PJOwOUojPfvqrLyG77WPSOMwN6H-0OvNpUSfmhpvadeCowPpQ4YvlX1l9jQ_VODskWO9PXflY1S5Bl_FO_oFiWiD9SXukwWB3N-BqAtLTdjyJdXb0gwB6RqcPIQ","2e301c466b80-interactive_substitute_manual.html-868")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการใช้งาน: แท็บอะไหล่ทดแทน (Substitute Tab)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f8fafc; /* Warm neutral/slate */
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        /* Custom scrollbar for tables */
+        .scroller::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        .scroller::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .scroller::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .scroller::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .tab-active {
+            border-bottom: 2px solid #3b82f6;
+            color: #1d4ed8;
+            background-color: #eff6ff;
+        }
+    </style>
+    <!-- Chosen Palette: Warm Neutral Background (#f8fafc) with Industrial Blue Accents (#3b82f6) and Slate text for readability. Professional and calm. -->
+    <!-- Application Structure Plan: 
+         1. Hero Section: Title and Overview from the source report.
+         2. Logic Explorer (Concept): Interactive visualization of the A<->B and A->B,C rules using DOM elements to explain the complex logic described in 'Remarks 2'.
+         3. Task Simulator (Procedure): A split-view interactive section. Left side lists the steps for 'Connect' and 'Remove'. Right side is a functional Mock UI of the software described. Users must perform the actions (Click Connect, Select Item, Save) to advance the guide. This promotes 'learning by doing'.
+         4. Data Context (Analysis): A Chart.js visualization showing 'Stock Levels' of potential substitutes vs the main item, derived from the lookup window data in the report. This adds analytical value to the manual.
+    -->
+    <!-- Visualization & Content Choices:
+         - Mock UI: Recreated using HTML/Tailwind Grid to simulate the legacy software interface. This is the most effective way to teach the 'Procedure' goal.
+         - Logic Nodes: CSS-styled Divs and absolute positioning to visualize the 'Relationship' goal (Material A links to B). Interaction highlights connections.
+         - Chart.js Bar Chart: Visualizes 'Stock' data found in the lookup window screenshot to support the 'Inform/Compare' goal, helping users understand why they might choose one substitute over another based on availability.
+         - CONFIRMATION: NO SVG graphics used. NO Mermaid JS used.
+    -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-4{bottom:1rem}.left-1\/2{left:50%}.left-4{left:1rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.top-5{top:1.25rem}.top-8{top:2rem}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-2{height:0.5rem}.h-48{height:12rem}.h-8{height:2rem}.h-\[400px\]{height:400px}.h-\[85\%\]{height:85%}.h-full{height:100%}.h-1{height:0.25rem}.min-h-\[300px\]{min-height:300px}.w-2{width:0.5rem}.w-8{width:2rem}.w-\[90\%\]{width:90%}.w-full{width:100%}.w-16{width:4rem}.w-32{width:8rem}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.cursor-not-allowed{cursor:not-allowed}.scroll-mt-20{scroll-margin-top:5rem}.list-disc{list-style-type:disc}.list-decimal{list-style-type:decimal}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-16{gap:4rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-b-lg{border-bottom-right-radius:0.5rem;border-bottom-left-radius:0.5rem}.rounded-t-lg{border-top-left-radius:0.5rem;border-top-right-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-400{--tw-border-opacity:1;border-color:rgb(148 163 184 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-yellow-100{--tw-border-opacity:1;border-color:rgb(254 249 195 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-green-200{--tw-border-opacity:1;border-color:rgb(187 247 208 / var(--tw-border-opacity, 1))}.border-t-blue-500{--tw-border-opacity:1;border-top-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-green-400{--tw-bg-opacity:1;background-color:rgb(74 222 128 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-red-400{--tw-bg-opacity:1;background-color:rgb(248 113 113 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-white\/30{background-color:rgb(255 255 255 / 0.3)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-slate-700{--tw-gradient-from:#334155 var(--tw-gradient-from-position);--tw-gradient-to:rgb(51 65 85 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-slate-600{--tw-gradient-to:#475569 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pl-4{padding-left:1rem}.pr-2{padding-right:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.opacity-50{opacity:0.5}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:text-red-200:hover{--tw-text-opacity:1;color:rgb(254 202 202 / var(--tw-text-opacity, 1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.active\:bg-slate-300:active{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-50:disabled{opacity:0.5}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:col-span-1{grid-column:span 1 / span 1}.md\:col-span-2{grid-column:span 2 / span 2}.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}@media (min-width: 1280px){.xl\:w-1\/3{width:33.333333%}.xl\:w-2\/3{width:66.666667%}.xl\:flex-row{flex-direction:row}}</style></head>
+<body class="text-slate-700">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl text-blue-600">❖</span>
+                <h1 class="text-xl font-bold text-slate-800">คู่มือ: การอัปเดตแท็บอะไหล่ทดแทน</h1>
+            </div>
+            <nav class="hidden md:flex space-x-4 text-sm font-medium text-slate-500">
+                <button onclick="scrollToSection(&#39;concept&#39;)" class="hover:text-blue-600 transition">หลักการทำงาน</button>
+                <button onclick="scrollToSection(&#39;simulator&#39;)" class="hover:text-blue-600 transition">ทดลองใช้งาน</button>
+                <button onclick="scrollToSection(&#39;analysis&#39;)" class="hover:text-blue-600 transition">วิเคราะห์ข้อมูลสต็อก</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- Intro Section -->
+        <section class="grid md:grid-cols-2 gap-8 items-center bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900 mb-4">ภาพรวม (Overview)</h2>
+                <p class="mb-4 leading-relaxed">
+                    หน้าจอหลักของรายการวัสดุ (Material items) เช่น อะไหล่สำรอง (Spare Parts) มีแท็บข้อมูลต่างๆ ที่สำคัญ 
+                    <strong>แท็บอะไหล่ทดแทน (Substitute)</strong> ใช้สำหรับบริหารจัดการวัสดุที่สามารถใช้ทดแทนกันได้ 
+                    เมื่อสต็อกรายการหลักหมด คุณสามารถค้นหาและเบิกจ่ายรายการที่เชื่อมโยงไว้ในแท็บนี้แทน
+                </p>
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 text-sm text-blue-700">
+                    <strong>ฟีเจอร์หลัก:</strong> คุณสามารถเชื่อมโยงวัสดุสิ้นเปลือง (Consumable) เป็นอะไหล่ทดแทนสำหรับอะไหล่สำรอง (Spare Part) ได้ และในทางกลับกัน
+                </div>
+            </div>
+            <div class="bg-slate-50 p-6 rounded-lg border border-slate-200 flex flex-col items-center justify-center text-center">
+                <div class="text-4xl mb-2">🔄</div>
+                <h3 class="font-semibold text-lg text-slate-800">การเชื่อมโยงแบบสองทิศทาง</h3>
+                <p class="text-sm text-slate-500 mt-2">ระบบจัดการความสัมพันธ์ระหว่างวัสดุ A และ B โดยอัตโนมัติ<br>เรียนรู้เพิ่มเติมในส่วน "หลักการทำงาน"</p>
+            </div>
+        </section>
+
+        <!-- Logic Explorer Section -->
+        <section id="concept" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-2">
+                    <span class="bg-blue-100 text-blue-600 text-sm font-bold px-2 py-1 rounded">ส่วนที่ 1</span>
+                    หลักการทำงานและตรรกะ (Logic &amp; Rules)
+                </h2>
+                <p class="text-slate-600 mt-2">คลิกที่กฎด้านล่างเพื่อดูการทำงานของระบบจัดการความสัมพันธ์อะไหล่ทดแทน</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-6">
+                <!-- Interactive Cards -->
+                <div class="space-y-4">
+                    <button onclick="setLogicMode(&#39;bidirectional&#39;)" id="btn-logic-1" class="w-full text-left p-4 rounded-lg border-2 transition hover:shadow-md logic-btn border-blue-500 bg-blue-50">
+                        <h4 class="font-bold text-slate-800 mb-1">กฎข้อที่ 1: การแทนที่อัตโนมัติ</h4>
+                        <p class="text-sm text-slate-600">เมื่อกำหนด B เป็นตัวแทนของ A ระบบจะกำหนด A เป็นตัวแทนของ B ด้วย</p>
+                    </button>
+                    <button onclick="setLogicMode(&#39;multi&#39;)" id="btn-logic-2" class="w-full text-left p-4 rounded-lg border-2 border-transparent bg-white hover:bg-slate-50 transition hover:shadow-md logic-btn">
+                        <h4 class="font-bold text-slate-800 mb-1">กฎข้อที่ 2: หลายตัวแทน</h4>
+                        <p class="text-sm text-slate-600">A เป็นตัวแทนของทั้ง B และ C แต่ B และ C ไม่ได้เป็นตัวแทนซึ่งกันและกัน</p>
+                    </button>
+                    <button onclick="setLogicMode(&#39;type&#39;)" id="btn-logic-3" class="w-full text-left p-4 rounded-lg border-2 border-transparent bg-white hover:bg-slate-50 transition hover:shadow-md logic-btn">
+                        <h4 class="font-bold text-slate-800 mb-1">กฎข้อที่ 3: ข้ามประเภท</h4>
+                        <p class="text-sm text-slate-600">เชื่อมโยง Consumable กับ Spare Part ได้อย่างอิสระ</p>
+                    </button>
+                </div>
+
+                <!-- Visualization Area -->
+                <div class="lg:col-span-2 bg-slate-800 rounded-xl p-8 relative min-h-[300px] flex items-center justify-center overflow-hidden">
+                    <div id="logic-viz-container" class="relative w-full h-full flex items-center justify-center transition-all duration-500">
+                    <div class="flex items-center gap-16 relative">
+                        <div class="flex flex-col items-center z-10">
+                            <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg border-4 border-blue-200">A</div>
+                            <span class="mt-2 text-white font-medium">Material A</span>
+                        </div>
+                        <div class="h-1 bg-white/30 w-32 absolute left-1/2 -translate-x-1/2 top-8"></div>
+                        <div class="absolute left-1/2 -translate-x-1/2 top-5 animate-pulse text-white text-2xl font-bold">⬌</div>
+                        <div class="flex flex-col items-center z-10">
+                            <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg border-4 border-green-200">B</div>
+                            <span class="mt-2 text-white font-medium">Material B</span>
+                        </div>
+                    </div>
+                </div>
+                    <div id="logic-desc" class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur p-3 rounded-lg text-sm text-slate-800 shadow-lg text-center font-medium"><span class="text-blue-600 font-bold">Rule:</span> เชื่อม A กับ B <span class="text-xl">➔</span> ระบบสร้างการเชื่อมโยงกลับจาก B ไป A โดยอัตโนมัติ</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulator Section -->
+        <section id="simulator" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-2">
+                    <span class="bg-indigo-100 text-indigo-600 text-sm font-bold px-2 py-1 rounded">ส่วนที่ 2</span>
+                    จำลองการใช้งานจริง (Simulation)
+                </h2>
+                <p class="text-slate-600 mt-2">ฝึกฝนขั้นตอนการ <strong>เชื่อมโยง (Connect)</strong> และ <strong>ลบ (Remove)</strong> อะไหล่ทดแทนผ่านหน้าจอจำลอง</p>
+            </div>
+
+            <div class="flex flex-col xl:flex-row gap-8">
+                <!-- Instructions / Controller -->
+                <div class="xl:w-1/3 space-y-4">
+                    <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                        <h3 class="font-bold text-lg mb-4 text-slate-800 border-b pb-2">เลือกภารกิจ</h3>
+                        <div class="flex gap-2 mb-4">
+                            <button onclick="setSimMode(&#39;connect&#39;)" id="mode-connect" class="flex-1 py-2 px-4 rounded bg-blue-600 text-white font-medium text-sm hover:bg-blue-700 transition">เชื่อมโยงรายการ</button>
+                            <button onclick="setSimMode(&#39;remove&#39;)" id="mode-remove" class="flex-1 py-2 px-4 rounded bg-slate-100 text-slate-600 font-medium text-sm hover:bg-slate-200 transition">ลบรายการ</button>
+                        </div>
+                        <div id="instruction-text" class="text-sm text-slate-600 space-y-2 leading-relaxed h-48 overflow-y-auto pr-2 scroller">
+                    <ol class="list-decimal pl-4 space-y-3">
+                        <li class="step-item">คลิกปุ่ม <strong>Connect</strong> ในหน้าต่างจำลองด้านขวา เพื่อเปิดหน้าต่างค้นหา</li>
+                        <li class="step-item">คลิกเลือกรายการวัสดุที่ต้องการ (เช่น Cecips หรือ AVR)</li>
+                        <li class="step-item">คลิกปุ่ม <strong>OK</strong> ในหน้าต่างค้นหา</li>
+                        <li class="step-item">ตรวจสอบรายการในตาราง แล้วกดปุ่ม <strong>Save</strong></li>
+                    </ol>
+                </div>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-100 text-xs text-yellow-800">
+                        <strong>Tips:</strong> อย่าลืมกดปุ่ม <em>Save</em> ทุกครั้งหลังทำการเปลี่ยนแปลงเพื่อให้ข้อมูลถูกบันทึกในระบบ
+                    </div>
+                </div>
+
+                <!-- Mock UI -->
+                <div class="xl:w-2/3 bg-slate-200 p-4 rounded-xl border border-slate-300 shadow-inner overflow-hidden relative">
+                    <!-- Window Header -->
+                    <div class="bg-gradient-to-r from-slate-700 to-slate-600 text-white px-3 py-1 rounded-t-lg text-xs flex justify-between items-center">
+                        <span>Material Management - Spare Parts</span>
+                        <div class="flex gap-1">
+                            <div class="w-2 h-2 rounded-full bg-yellow-400"></div>
+                            <div class="w-2 h-2 rounded-full bg-green-400"></div>
+                            <div class="w-2 h-2 rounded-full bg-red-400"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Main Window Body -->
+                    <div class="bg-slate-100 p-4 h-[400px] flex flex-col gap-4 rounded-b-lg font-sans relative">
+                        
+                        <!-- Top Info -->
+                        <div class="grid grid-cols-2 gap-4 text-xs bg-white p-3 border border-slate-300 shadow-sm">
+                            <div><span class="font-bold text-slate-500">Material ID:</span> 381.90/00022</div>
+                            <div><span class="font-bold text-slate-500">Material Name:</span> Bolt</div>
+                            <div><span class="font-bold text-slate-500">Stock:</span> 6.0000</div>
+                            <div><span class="font-bold text-slate-500">Unit:</span> PCS</div>
+                        </div>
+
+                        <!-- Tabs -->
+                        <div class="flex text-xs border-b border-slate-300 bg-slate-50 overflow-x-auto scroller whitespace-nowrap">
+                            <div class="px-3 py-1 border-r border-slate-300 text-slate-500 cursor-pointer hover:bg-slate-100">Detail</div>
+                            <div class="px-3 py-1 border-r border-slate-300 font-bold bg-white text-blue-700 border-t-2 border-t-blue-500">Substitute (<span id="sub-count">0</span>)</div>
+                            <div class="px-3 py-1 border-r border-slate-300 text-slate-500 cursor-pointer hover:bg-slate-100">Order Level</div>
+                            <div class="px-3 py-1 border-r border-slate-300 text-slate-500 cursor-pointer hover:bg-slate-100">Locations</div>
+                            <div class="px-3 py-1 border-r border-slate-300 text-slate-500 cursor-pointer hover:bg-slate-100">Suppliers</div>
+                        </div>
+
+                        <!-- Tab Content: Substitute -->
+                        <div class="flex-1 bg-white border border-slate-300 p-2 flex flex-col relative">
+                            <!-- Toolbar -->
+                            <div class="flex justify-end gap-2 mb-2">
+                                <button onclick="openLookup()" id="ui-btn-connect" class="px-3 py-1 bg-slate-100 border border-slate-400 text-xs rounded shadow-sm hover:bg-slate-200 active:bg-slate-300 transition">Connect</button>
+                                <button onclick="removeSelected()" id="ui-btn-remove" class="px-3 py-1 bg-slate-100 border border-slate-400 text-xs rounded shadow-sm hover:bg-slate-200 active:bg-slate-300 transition opacity-50 cursor-not-allowed" disabled="">Remove</button>
+                            </div>
+
+                            <!-- Grid -->
+                            <div class="flex-1 border border-slate-300 bg-white overflow-auto scroller">
+                                <table class="w-full text-xs text-left border-collapse">
+                                    <thead class="bg-slate-100 sticky top-0">
+                                        <tr>
+                                            <th class="border-b border-r p-1 font-semibold w-8 text-center"></th>
+                                            <th class="border-b border-r p-1 font-semibold">Material ID</th>
+                                            <th class="border-b border-r p-1 font-semibold">Material Name</th>
+                                            <th class="border-b p-1 font-semibold text-right">Stock</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="substitute-table-body"><tr><td colspan="4" class="p-4 text-center text-slate-400 italic">No substitutes connected</td></tr></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Footer Actions -->
+                        <div class="h-8 border-t border-slate-300 flex items-center justify-between px-2 bg-slate-50">
+                            <span class="text-xs text-slate-400">Record: 1 of 1</span>
+                            <button onclick="saveChanges()" id="ui-btn-save" class="px-4 py-0.5 bg-blue-600 text-white text-xs rounded hover:bg-blue-700 shadow-sm transition disabled:opacity-50 disabled:cursor-not-allowed opacity-50 cursor-not-allowed" disabled="">Save</button>
+                        </div>
+
+                        <!-- Modal Overlay (Lookup) -->
+                        <div id="lookup-modal" class="absolute inset-0 bg-black/40 hidden items-center justify-center z-10 backdrop-blur-sm">
+                            <div class="bg-white w-[90%] h-[85%] shadow-2xl rounded border border-slate-400 flex flex-col text-xs">
+                                <div class="bg-blue-600 text-white px-2 py-1 font-bold flex justify-between">
+                                    <span>Lookup - Substitute</span>
+                                    <button onclick="closeLookup()" class="hover:text-red-200">✕</button>
+                                </div>
+                                <div class="p-2 bg-slate-100 border-b">
+                                    <input type="text" placeholder="Search Material..." class="w-full p-1 border rounded">
+                                </div>
+                                <div class="flex-1 overflow-auto bg-white scroller">
+                                    <table class="w-full text-left border-collapse">
+                                        <thead class="bg-slate-50 sticky top-0 shadow-sm">
+                                            <tr>
+                                                <th class="p-2 border-b">Select</th>
+                                                <th class="p-2 border-b">Material ID</th>
+                                                <th class="p-2 border-b">Description</th>
+                                                <th class="p-2 border-b text-right">Stock</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="lookup-list">
+                                            <!-- Lookup Items -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="p-2 border-t bg-slate-50 flex justify-end gap-2">
+                                    <button onclick="confirmLookup()" class="px-4 py-1 bg-slate-200 border border-slate-400 rounded hover:bg-slate-300">OK</button>
+                                    <button onclick="closeLookup()" class="px-4 py-1 bg-white border border-slate-300 rounded hover:bg-slate-50">Cancel</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Success Toast -->
+                        <div id="toast" class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-green-600 text-white px-4 py-2 rounded shadow-lg opacity-0 transition-opacity duration-300 pointer-events-none text-sm font-medium z-20">
+                            บันทึกข้อมูลเรียบร้อยแล้ว
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analysis Section -->
+        <section id="analysis" class="scroll-mt-20">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-1">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <span class="bg-green-100 text-green-600 text-sm font-bold px-2 py-1 rounded">ส่วนที่ 3</span>
+                        ข้อมูลเชิงลึก (Insights)
+                    </h2>
+                    <p class="text-slate-600 mb-4">
+                        การมีอะไหล่ทดแทนช่วยลดความเสี่ยงเมื่อของขาดสต็อก 
+                        กราฟแสดงเปรียบเทียบจำนวนสต็อกของรายการหลัก (Bolt) และอะไหล่ที่สามารถใช้ทดแทนได้ในฐานข้อมูล
+                    </p>
+                    <div class="p-4 bg-white rounded-lg border border-slate-200 shadow-sm text-sm">
+                        <h4 class="font-bold text-slate-800 mb-2">ทำไมข้อมูลนี้สำคัญ?</h4>
+                        <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                            <li>ช่วยตัดสินใจเลือก Connect รายการที่มีของพร้อมใช้</li>
+                            <li>บริหารจัดการ Inventory ได้มีประสิทธิภาพ</li>
+                            <li>ลด Downtime ของเครื่องจักรเมื่อรออะไหล่</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:col-span-2 bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col justify-center">
+                    <div class="chart-container">
+                        <canvas id="stockChart" width="480" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 600px;"></canvas>
+                    </div>
+                    <p class="text-center text-xs text-slate-400 mt-4">ข้อมูลอ้างอิงจากรายการในหน้าต่าง Lookup (ตามเอกสารต้นฉบับ)</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-800 text-slate-300 py-8 text-center text-sm">
+        <p>© 2025 BASSnet Manual Interactive Guide. Generated based on provided documentation.</p>
+    </footer>
+
+    <script>
+        // --- DATA & STATE ---
+        const initialSubstitutes = [
+            // Starting empty or with one item to match PDF screenshot "Record 1 of 1" but initially empty in logic demo
+            // Actually PDF shows empty grid initially then connected item. 
+            // Screenshot 1 shows empty grid. Screenshot 2 shows Lookup. Screenshot 3 shows logic result (implied).
+            // Let's start with NO substitutes connected to "Bolt" to let user play.
+        ];
+        
+        // Data derived from the Lookup window screenshot in PDF
+        const lookupData = [
+            { id: '861.01/00022', name: 'Cecips', stock: 12.0 },
+            { id: '861.01/00010', name: 'AVR', stock: 5.0 },
+            { id: '861.01/00034', name: 'Cover Top Panel', stock: 0.0 },
+            { id: '861.01/00032', name: 'Cover Screws', stock: 100.0 },
+            { id: '861.01/00026', name: 'Coupling Sleeve', stock: 2.0 },
+            { id: '861.01/00025', name: 'Coupling Disc', stock: 4.0 }
+        ];
+
+        let currentSubstitutes = [];
+        let selectedRowIndex = -1;
+        let selectedLookupIndex = -1;
+        let pendingSave = false;
+
+        // --- SECTION 1: LOGIC VISUALIZER ---
+        function setLogicMode(mode) {
+            // Update buttons
+            document.querySelectorAll('.logic-btn').forEach(btn => {
+                btn.classList.remove('border-blue-500', 'bg-blue-50');
+                btn.classList.add('border-transparent', 'bg-white');
+            });
+            
+            const activeBtnId = mode === 'bidirectional' ? 'btn-logic-1' : mode === 'multi' ? 'btn-logic-2' : 'btn-logic-3';
+            const activeBtn = document.getElementById(activeBtnId);
+            activeBtn.classList.remove('border-transparent', 'bg-white');
+            activeBtn.classList.add('border-blue-500', 'bg-blue-50');
+
+            const container = document.getElementById('logic-viz-container');
+            const desc = document.getElementById('logic-desc');
+            
+            // Clear container
+            container.innerHTML = '';
+
+            if (mode === 'bidirectional') {
+                desc.innerHTML = `<span class="text-blue-600 font-bold">Rule:</span> เชื่อม A กับ B <span class="text-xl">➔</span> ระบบสร้างการเชื่อมโยงกลับจาก B ไป A โดยอัตโนมัติ`;
+                container.innerHTML = `
+                    <div class="flex items-center gap-16 relative">
+                        <div class="flex flex-col items-center z-10">
+                            <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg border-4 border-blue-200">A</div>
+                            <span class="mt-2 text-white font-medium">Material A</span>
+                        </div>
+                        <div class="h-1 bg-white/30 w-32 absolute left-1/2 -translate-x-1/2 top-8"></div>
+                        <div class="absolute left-1/2 -translate-x-1/2 top-5 animate-pulse text-white text-2xl font-bold">⬌</div>
+                        <div class="flex flex-col items-center z-10">
+                            <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg border-4 border-green-200">B</div>
+                            <span class="mt-2 text-white font-medium">Material B</span>
+                        </div>
+                    </div>
+                `;
+            } else if (mode === 'multi') {
+                desc.innerHTML = `<span class="text-blue-600 font-bold">Rule:</span> A เชื่อมกับ B และ C แต่ <span class="text-red-500 font-bold">B ไม่เชื่อมกับ C</span>`;
+                container.innerHTML = `
+                    <div class="relative w-full max-w-md h-64 mx-auto">
+                        <!-- Node A -->
+                        <div class="absolute top-0 left-1/2 -translate-x-1/2 flex flex-col items-center z-10">
+                            <div class="w-14 h-14 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg">A</div>
+                        </div>
+                        
+                        <!-- Node B -->
+                        <div class="absolute bottom-4 left-4 flex flex-col items-center z-10">
+                            <div class="w-14 h-14 bg-green-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg">B</div>
+                        </div>
+
+                        <!-- Node C -->
+                        <div class="absolute bottom-4 right-4 flex flex-col items-center z-10">
+                            <div class="w-14 h-14 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg">C</div>
+                        </div>
+
+                        <!-- Lines -->
+                        <svg class="absolute inset-0 w-full h-full pointer-events-none">
+                            <line x1="50%" y1="2rem" x2="10%" y2="85%" stroke="white" stroke-width="3" stroke-dasharray="5" />
+                            <line x1="50%" y1="2rem" x2="90%" y2="85%" stroke="white" stroke-width="3" stroke-dasharray="5" />
+                            <!-- No Line between B and C visual indicator -->
+                            <line x1="15%" y1="88%" x2="85%" y2="88%" stroke="#ef4444" stroke-width="2" opacity="0.5" />
+                            <text x="50%" y="86%" fill="#ef4444" font-size="20" text-anchor="middle" font-weight="bold">✕</text>
+                        </svg>
+                    </div>
+                `;
+            } else if (mode === 'type') {
+                desc.innerHTML = `<span class="text-blue-600 font-bold">Rule:</span> อะไหล่สำรอง (Spare) สามารถใช้วัสดุสิ้นเปลือง (Consumable) แทนได้`;
+                container.innerHTML = `
+                    <div class="flex items-center justify-center gap-8">
+                        <div class="p-4 bg-slate-700/50 rounded-lg border border-slate-500 text-center w-32">
+                            <div class="text-3xl mb-1">⚙️</div>
+                            <div class="text-white text-xs">Spare Part</div>
+                        </div>
+                        <div class="text-green-400 text-2xl font-bold">⟷</div>
+                        <div class="p-4 bg-slate-700/50 rounded-lg border border-slate-500 text-center w-32">
+                            <div class="text-3xl mb-1">🛢️</div>
+                            <div class="text-white text-xs">Consumable</div>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        // --- SECTION 2: SIMULATOR UI ---
+        
+        function renderTable() {
+            const tbody = document.getElementById('substitute-table-body');
+            const countSpan = document.getElementById('sub-count');
+            
+            tbody.innerHTML = '';
+            countSpan.innerText = currentSubstitutes.length;
+
+            if (currentSubstitutes.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="4" class="p-4 text-center text-slate-400 italic">No substitutes connected</td></tr>`;
+            } else {
+                currentSubstitutes.forEach((item, index) => {
+                    const row = document.createElement('tr');
+                    row.className = `cursor-pointer hover:bg-blue-50 transition ${index === selectedRowIndex ? 'bg-blue-100' : ''}`;
+                    row.onclick = () => selectRow(index);
+                    row.innerHTML = `
+                        <td class="border-b border-r p-1 text-center text-slate-400 text-[10px]">▶</td>
+                        <td class="border-b border-r p-1">${item.id}</td>
+                        <td class="border-b border-r p-1">${item.name}</td>
+                        <td class="border-b p-1 text-right">${item.stock.toFixed(4)}</td>
+                    `;
+                    tbody.appendChild(row);
+                });
+            }
+            updateButtons();
+        }
+
+        function selectRow(index) {
+            selectedRowIndex = index;
+            renderTable();
+        }
+
+        function updateButtons() {
+            const btnRemove = document.getElementById('ui-btn-remove');
+            const btnSave = document.getElementById('ui-btn-save');
+            
+            if(selectedRowIndex > -1) {
+                btnRemove.classList.remove('opacity-50', 'cursor-not-allowed');
+                btnRemove.disabled = false;
+            } else {
+                btnRemove.classList.add('opacity-50', 'cursor-not-allowed');
+                btnRemove.disabled = true;
+            }
+
+            if(pendingSave) {
+                btnSave.classList.remove('opacity-50', 'cursor-not-allowed', 'bg-slate-400');
+                btnSave.classList.add('bg-blue-600', 'hover:bg-blue-700', 'animate-pulse');
+                btnSave.disabled = false;
+            } else {
+                btnSave.classList.add('opacity-50', 'cursor-not-allowed');
+                btnSave.classList.remove('animate-pulse');
+                btnSave.disabled = true;
+            }
+        }
+
+        function openLookup() {
+            document.getElementById('lookup-modal').classList.remove('hidden');
+            document.getElementById('lookup-modal').classList.add('flex');
+            renderLookupList();
+        }
+
+        function closeLookup() {
+            document.getElementById('lookup-modal').classList.add('hidden');
+            document.getElementById('lookup-modal').classList.remove('flex');
+            selectedLookupIndex = -1;
+        }
+
+        function renderLookupList() {
+            const list = document.getElementById('lookup-list');
+            list.innerHTML = '';
+            lookupData.forEach((item, index) => {
+                // Don't show if already connected
+                if(currentSubstitutes.some(sub => sub.id === item.id)) return;
+
+                const tr = document.createElement('tr');
+                tr.className = `cursor-pointer hover:bg-blue-50 text-xs ${index === selectedLookupIndex ? 'bg-blue-200' : ''}`;
+                tr.onclick = () => {
+                    selectedLookupIndex = index;
+                    renderLookupList(); // re-render to show selection highlight
+                };
+                tr.innerHTML = `
+                    <td class="p-2 border-b text-center w-8">
+                        <div class="w-3 h-3 border border-slate-400 rounded-sm ${index === selectedLookupIndex ? 'bg-blue-600 border-blue-600' : 'bg-white'}"></div>
+                    </td>
+                    <td class="p-2 border-b font-mono">${item.id}</td>
+                    <td class="p-2 border-b">${item.name}</td>
+                    <td class="p-2 border-b text-right">${item.stock.toFixed(4)}</td>
+                `;
+                list.appendChild(tr);
+            });
+        }
+
+        function confirmLookup() {
+            if (selectedLookupIndex > -1) {
+                const item = lookupData[selectedLookupIndex];
+                currentSubstitutes.push(item);
+                closeLookup();
+                pendingSave = true;
+                selectedRowIndex = -1;
+                renderTable();
+                
+                // Feedback for simulator
+                const steps = document.querySelectorAll('.step-item');
+                if(steps[2]) steps[2].classList.add('text-green-600', 'font-bold'); // Highlight "Click OK" step
+            }
+        }
+
+        function removeSelected() {
+            if (selectedRowIndex > -1) {
+                currentSubstitutes.splice(selectedRowIndex, 1);
+                selectedRowIndex = -1;
+                pendingSave = true;
+                renderTable();
+            }
+        }
+
+        function saveChanges() {
+            if(!pendingSave) return;
+            
+            // Show toast
+            const toast = document.getElementById('toast');
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 3000);
+
+            pendingSave = false;
+            updateButtons();
+
+            // Check simulator progress
+            const mode = document.getElementById('mode-connect').classList.contains('bg-blue-600') ? 'connect' : 'remove';
+            if(mode === 'connect' && currentSubstitutes.length > 0) {
+                 document.getElementById('instruction-text').innerHTML += `<div class="mt-4 p-2 bg-green-50 text-green-700 rounded border border-green-200">🎉 เก่งมาก! คุณเชื่อมโยงอะไหล่สำเร็จ</div>`;
+            } else if (mode === 'remove') {
+                 document.getElementById('instruction-text').innerHTML += `<div class="mt-4 p-2 bg-green-50 text-green-700 rounded border border-green-200">🎉 เรียบร้อย! คุณลบรายการสำเร็จ</div>`;
+            }
+        }
+
+        // --- SIMULATOR INSTRUCTIONS ---
+        function setSimMode(mode) {
+            const btnConnect = document.getElementById('mode-connect');
+            const btnRemove = document.getElementById('mode-remove');
+            const instructions = document.getElementById('instruction-text');
+
+            if (mode === 'connect') {
+                btnConnect.classList.replace('bg-slate-100', 'bg-blue-600');
+                btnConnect.classList.replace('text-slate-600', 'text-white');
+                btnRemove.classList.replace('bg-blue-600', 'bg-slate-100');
+                btnRemove.classList.replace('text-white', 'text-slate-600');
+
+                instructions.innerHTML = `
+                    <ol class="list-decimal pl-4 space-y-3">
+                        <li class="step-item">คลิกปุ่ม <strong>Connect</strong> ในหน้าต่างจำลองด้านขวา เพื่อเปิดหน้าต่างค้นหา</li>
+                        <li class="step-item">คลิกเลือกรายการวัสดุที่ต้องการ (เช่น Cecips หรือ AVR)</li>
+                        <li class="step-item">คลิกปุ่ม <strong>OK</strong> ในหน้าต่างค้นหา</li>
+                        <li class="step-item">ตรวจสอบรายการในตาราง แล้วกดปุ่ม <strong>Save</strong></li>
+                    </ol>
+                `;
+            } else {
+                btnRemove.classList.replace('bg-slate-100', 'bg-blue-600');
+                btnRemove.classList.replace('text-slate-600', 'text-white');
+                btnConnect.classList.replace('bg-blue-600', 'bg-slate-100');
+                btnConnect.classList.replace('text-white', 'text-slate-600');
+
+                instructions.innerHTML = `
+                    <ol class="list-decimal pl-4 space-y-3">
+                        <li class="step-item">คลิกเลือกแถวของรายการในตารางที่ต้องการลบ (ต้องมีรายการก่อน)</li>
+                        <li class="step-item">คลิกปุ่ม <strong>Remove</strong> ด้านขวาบนของตาราง</li>
+                        <li class="step-item">รายการจะหายไปจากตาราง</li>
+                        <li class="step-item">กดปุ่ม <strong>Save</strong> เพื่อยืนยันการลบ</li>
+                    </ol>
+                `;
+            }
+        }
+
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // --- CHART JS ---
+        function initChart() {
+            const ctx = document.getElementById('stockChart').getContext('2d');
+            
+            // Prepare data: Main Item + Substitutes
+            const labels = ['Main: Bolt', ...lookupData.map(d => d.name)];
+            const dataPoints = [6.0, ...lookupData.map(d => d.stock)];
+            const bgColors = [
+                'rgba(59, 130, 246, 0.8)', // Blue for main
+                ...lookupData.map(() => 'rgba(148, 163, 184, 0.5)') // Slate for others
+            ];
+
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Stock Level (หน่วย)',
+                        data: dataPoints,
+                        backgroundColor: bgColors,
+                        borderRadius: 4,
+                        barPercentage: 0.6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return `Stock: ${context.raw}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { color: '#f1f5f9' }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        // --- INIT ---
+        window.onload = function() {
+            setLogicMode('bidirectional');
+            setSimMode('connect');
+            renderTable();
+            initChart();
+        };
+
+    </script>
+
+</body></html>
